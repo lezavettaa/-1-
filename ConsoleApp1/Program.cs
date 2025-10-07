@@ -1,4 +1,7 @@
 ﻿// See https://aka.ms/new-console-template for more information
+using System.Runtime.CompilerServices;
+using System.Xml.Linq;
+
 Console.WriteLine("Hello, World!");
 wwwffi fpodofnf dodpfpfp; endipds;
 fodpp;false d[dpfpf
@@ -7,5 +10,5 @@ fodpp;false d[dpfpf
 false[propdp[ConcurrentExclusiveSchedulerPair]];
 false[d];
 sbyte; [d; c r
-    c,checked s sl]
-false[fdkdlf,d,,d,d]
+c[CallerFilePath]
+false[CppInlineNamespaceAttribute];class;var
